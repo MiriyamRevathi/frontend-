@@ -1,0 +1,15 @@
+{
+  "name": "fm-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "start": "concurrently -n backend,frontend -c blue.bold,magenta.bold \"npm:dev --workspace backend\" \"npm:start --workspace frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
